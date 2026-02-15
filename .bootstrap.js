@@ -77,7 +77,9 @@ function updateWranglerJsonc() {
 }
 
 function runSetupCommands() {
-    const commands = [];
+    const commands = [
+    "bun add react-json-view@^1.21.3"
+];
     
     if (commands.length === 0) {
         console.log('⊘ No setup commands to run');
