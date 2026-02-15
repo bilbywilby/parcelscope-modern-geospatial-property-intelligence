@@ -1,6 +1,6 @@
 # Cloudflare Workers React Template
 
-[![Deploy to Cloudflare][cloudflarebutton]]
+[![Deploy to Cloudflare][![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bilbywilby/parcelscope-modern-geospatial-property-intelligence)]
 
 A production-ready full-stack application template powered by **Cloudflare Workers**, **React 18**, **TypeScript**, **TailwindCSS**, and **shadcn/ui**. This template demonstrates a scalable chat application using **Durable Objects** for stateful entities (Users and ChatBoards) with indexed listing, CRUD operations, and real-time message handling.
 
@@ -128,7 +128,7 @@ bun run deploy
 
 This builds frontend assets, bundles the Worker, and deploys via Wrangler.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/bilbywilby/parcelscope-modern-geospatial-property-intelligence)
 
 **Custom Domain**: Update `wrangler.jsonc` and run `wrangler deploy`.
 
